@@ -1,0 +1,23 @@
+### 
+POST http://localhost:3000/user 
+Content-Type: application/json 
+
+{
+    "name" : "likita jan", 
+     "email" : "likita@gamil.com"
+}
+
+### 
+GET http://localhost:3001/user 
+
+
+### 
+POST http://localhost:3001/bus
+Content-Type: application/json 
+
+{
+    "seats":20
+}
+
+### 
+GET http://localhost:3001/bus/available/20
